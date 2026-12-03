@@ -1,11 +1,11 @@
 # Dr. Marsh — Recovered Satellite Transmission
 
-A static HTML/CSS/JavaScript experience designed as a recovered satellite transmission from Dr. Marsh's observatory.
+A static, responsive HTML/CSS/JS experience. Open `index.html` locally or publish the folder with GitHub Pages.
 
 ## Archive interaction
-Enter `LEO-1887` in the masked archive-reference field to reveal Dr. Marsh's recovered field note inside the CRT.
+Enter `LEO-1887` in the masked archive-reference field to open Dr. Marsh’s recovered field note inside the CRT. The receiver screen places the recovered transmission above the archive prompt.
 
 ## Motion
-The constellation stars softly pulse at staggered intervals, the chart drifts subtly, and the signal meter animates within the CRT. The trees remain part of the static desk-scene artwork. Animations respect `prefers-reduced-motion`.
+The constellation and signal meter animate subtly within the CRT. Window foliage is recreated as SVG silhouettes over the original static trees and sways gently in a breeze. The motion respects `prefers-reduced-motion`.
 
-No build step or backend is required. Open `index.html` locally or publish through GitHub Pages.
+No build step or backend is required.
