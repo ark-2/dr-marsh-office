@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171512">
+<meta name="description" content="A recovered satellite transmission from Dr. Marsh's private observatory terminal.">
+<title>Recovered Transmission — Dr. Marsh</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="scene" aria-label="Dr. Marsh's computer terminal on a wooden desk">
+  <img class="desk-scene" src="desk-scene.png" alt="A warmly lit vintage computer on a wooden desk, with a plush sheep, burgundy notebook, astronomy objects, and a starry night outside the window.">
+  <section class="crt-ui" id="crt-ui" aria-label="Satellite receiver interface">
+    <div class="receiver-screen" id="receiver-screen">
+      <header class="screen-header"><span>SATELLITE TRANSMISSION RECEIVED...</span><span class="connection-bars" aria-label="Connection strength"><i></i><i></i><i></i><i></i><i></i></span></header>
+      <div class="screen-rule"></div>
+      <div class="receiver-grid">
+        <div class="telemetry">
+          <div class="signal-label">SIGNAL STRENGTH:</div>
+          <div class="signal-meter" aria-label="Signal strength"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="readout"><span>FREQUENCY:</span><b>142.7 MHz</b></div>
+          <div class="readout"><span>ORIGIN:</span><b>UNKNOWN</b></div>
+          <div class="readout"><span>TIMESTAMP:</span><b id="utc-clock">21:47:32 UTC</b></div>
+        </div>
+        <div class="chart-frame" aria-label="Constellation chart">
+          <svg class="constellation" viewBox="0 0 260 250" aria-hidden="true">
+            <g class="constellation-rotor"><path d="M43 174 L75 113 L137 91 L174 47 L211 82 L188 148 L143 188"/><path class="orbit" d="M22 125 Q120 -12 238 126 Q130 270 22 125Z"/><g class="stars"><circle cx="43" cy="174" r="3"/><circle cx="75" cy="113" r="3.5"/><circle cx="137" cy="91" r="4"/><circle cx="174" cy="47" r="3"/><circle cx="211" cy="82" r="3.5"/><circle cx="188" cy="148" r="3"/><circle cx="143" cy="188" r="3.5"/></g></g>
+            <g class="tiny-stars"><circle cx="32" cy="34" r="1.5"/><circle cx="224" cy="31" r="1.3"/><circle cx="232" cy="204" r="1.7"/><circle cx="25" cy="216" r="1.2"/><circle cx="108" cy="20" r="1.2"/><circle cx="116" cy="225" r="1.4"/></g>
+          </svg>
+        </div>
+      </div>
+      <section class="transmission-box" aria-label="Recovered transmission">
+        <div class="transmission-heading">RECOVERED TRANSMISSION:</div>
+        <p>“...the lion turns, and<br>the heavens align...”</p>
+        <span>— D. Marsh</span>
+      </section>
+      <div class="bottom-rule"></div>
+      <form class="archive-form" id="archive-form">
+        <label for="archive-code">&gt; ENTER ARCHIVE REFERENCE:</label>
+        <div class="password-row"><input id="archive-code" name="archive-code" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-label="Archive reference"><button type="submit" aria-label="Submit archive reference">↵</button></div>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <section class="recovered-screen" id="recovered-screen" aria-live="polite" hidden>
+      <header class="screen-header"><span>ARCHIVE RECORD / 01</span><span class="recovered-tag">RECOVERED</span></header>
+      <div class="screen-rule"></div>
+      <p class="terminal-kicker">PRIVATE OBSERVATION REGISTER</p>
+      <h1>Field Note: The Lion</h1>
+      <p class="field-note">“The reference emblem was first recorded in the north-east quarter. In the recovered plate it now rests in the south-east. The heavens have turned by one quarter; preserve the direction of the stars and turn the chart accordingly.”</p>
+      <div class="bottom-rule"></div>
+      <div class="record-footer"><span>SOURCE: DR. MARSH</span><span>END OF RECORD</span></div>
+      <button class="return-terminal" id="return-terminal" type="button">&lt; RETURN TO RECEIVER</button>
+    </section>
+  </section>
+</main>
+<script src="script.js"></script>
+</body></html>
